@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unseen-chars"
+version = "0.1.0"
+description = "Find invisible and lookalike characters in files, and remove the ones that can be removed safely"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "bugshunter666"}]
+keywords = ["trojan-source", "unicode", "bidi", "zero-width", "homoglyph", "lint"]
+classifiers = [
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.scripts]
+unseen = "unseen.cli:main"
+
+[tool.setuptools]
+packages = ["unseen"]
