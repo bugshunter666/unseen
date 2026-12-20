@@ -1,5 +1,7 @@
 # unseen
 
+[![test](https://github.com/bugshunter666/unseen/actions/workflows/test.yml/badge.svg)](https://github.com/bugshunter666/unseen/actions/workflows/test.yml)
+
 Finds the characters you cannot see in a file: zero-width spaces, bidirectional
 controls, Unicode tag characters, fake spaces, and Cyrillic or Greek letters
 standing in for Latin ones. `--fix` removes the invisible ones, then proves the
